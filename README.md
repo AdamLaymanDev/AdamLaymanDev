@@ -24,7 +24,12 @@ Motivated and hands-on IT professional currently studying at My Computer Career,
 
 ## Skills Learned
 
-*Select skills in the builder to display them here.*
+Windows 11
+Networking
+Microsoft 365
+PowerShell
+Linux
+GitHub
 
 ---
 
